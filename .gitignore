@@ -1,0 +1,10 @@
+# Raw Olist CSVs and built SQLite warehouse (>100MB total)
+server/data/raw/*.csv
+server/data/olist.db
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+server/.env
